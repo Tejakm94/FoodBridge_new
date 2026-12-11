@@ -10,12 +10,12 @@ const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "FoodBridge — Surplus food, shared with care",
   description:
-    "FoodBridge connects hotels, venues and caterers with surplus food to ashrams, orphanages and NGOs across Karnataka.",
+    "FoodBridge connects hotels, venues and caterers with surplus food to ashrams, orphanages and NGOs across India.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${fraunces.variable} h-full antialiased`}>
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${fraunces.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
         <Header />
         <main className="flex-1">{children}</main>
@@ -27,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </div>
               <p className="mt-3 max-w-sm text-sm leading-relaxed">
                 Connecting surplus food from hotels, venues and caterers with ashrams, orphanages and NGOs
-                across Karnataka.
+                across India.
               </p>
             </div>
             <div className="text-sm">
@@ -47,7 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </div>
           </div>
           <div className="border-t border-white/10 py-5 text-center text-xs">
-            © {new Date().getFullYear()} FoodBridge · Karnataka · Every meal reaches someone.
+            © {new Date().getFullYear()} FoodBridge · India · Every meal reaches someone.
           </div>
         </footer>
       </body>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
-import kitchen from "../../../public/images/kitchen.jpg";
+import rice from "../../../public/images/rice.jpg";
 import { requireRole } from "@/lib/auth";
 import { query, queryOne } from "@/lib/db";
 import { fmtDateTime, fmtNum, fmtRelative, nowMs } from "@/lib/format";
@@ -41,7 +41,7 @@ export default async function DonorDashboard() {
   return (
     <>
     <PageHero
-      image={kitchen}
+      image={rice}
       tone="saffron"
       kicker={`Donor · ${donor.org_type}`}
       title={`Namaskara, ${donor.contact_name.split(" ")[0]}`}

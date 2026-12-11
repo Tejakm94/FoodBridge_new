@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
-import children from "../../../public/images/children.jpg";
+import care from "../../../public/images/care.jpg";
 import { requireRole } from "@/lib/auth";
 import { query, queryOne } from "@/lib/db";
 import { fmtDateTime, fmtNum, fmtRelative, nowMs } from "@/lib/format";
@@ -36,7 +36,7 @@ export default async function ReceiverDashboard() {
 
   return (
     <>
-    <PageHero image={children} kicker={`Receiver · ${me.org_type}`} title={me.org_name} subtitle={`Serving ${me.people_served ?? "—"} people · ${me.city}`}>
+    <PageHero image={care} kicker={`Receiver · ${me.org_type}`} title={me.org_name} subtitle={`Serving ${me.people_served ?? "—"} people · ${me.city}`}>
       {me.status === "approved" && (
         <Link href="/receiver/new" className="btn-accent !px-6 !py-3">+ Request food</Link>
       )}

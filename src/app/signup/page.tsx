@@ -3,7 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getCurrentUser, homeFor } from "@/lib/auth";
 import { SignupForm } from "./SignupForm";
-import serving from "../../../public/images/serving.jpg";
+import give from "../../../public/images/give.jpg";
 
 export default async function SignupPage({ searchParams }: PageProps<"/signup">) {
   const user = await getCurrentUser();
@@ -13,7 +13,7 @@ export default async function SignupPage({ searchParams }: PageProps<"/signup">)
     <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <aside className="hidden lg:block">
         <div className="sticky top-16 isolate h-[calc(100vh-4rem)] overflow-hidden">
-          <Image src={serving} alt="Volunteers serving a hot meal to a crowd" fill priority placeholder="blur" sizes="42vw" className="-z-10 object-cover" />
+          <Image src={give} alt="An elder placing food into a child's cupped hands" fill priority placeholder="blur" sizes="42vw" className="-z-10 object-cover" />
           <div className="absolute inset-0 -z-10 bg-gradient-to-t from-leaf-900/95 via-leaf-900/50 to-leaf-900/10" />
           <div className="flex h-full flex-col justify-end p-12 text-white">
             <h2 className="h-display text-4xl leading-tight font-semibold">Join the bridge between surplus and need.</h2>

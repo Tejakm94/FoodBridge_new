@@ -4,10 +4,18 @@ All photos are from Unsplash, used under the Unsplash License (free for commerci
 
 | File | Photographer | Source |
 |---|---|---|
-| hero.jpg | Zoshua Colah | https://unsplash.com/photos/indian-thalis-with-rice-and-a-variety-of-dishes-adzbTddUg68 |
-| platter.jpg | Zoshua Colah | https://unsplash.com/photos/delicious-indian-meal-served-on-a-platter-4pT9e68P_mU |
-| serving.jpg | Usman Ahmed | https://unsplash.com/photos/a-group-of-people-standing-around-a-big-bowl-of-food-YQE0XlUoupw |
-| plate.jpg | Karthick Gislen | https://unsplash.com/photos/a-woman-holding-a-bowl-of-rice-and-meat-_GJxmypaMcU |
-| kitchen.jpg | Brijender Dua | https://unsplash.com/photos/a-group-of-people-cooking-in-a-kitchen-JZg6JVZW0DE |
-| children.jpg | Shashi Ghosh | https://unsplash.com/photos/a-group-of-young-children-sitting-next-to-each-other-kW9AoD3PodQ |
-| volunteers.jpg | Joel Muniz | https://unsplash.com/photos/people-packing-food-in-plastic-bags-qvzjG2pF4bE |
+| hands-hero.jpg | Rohit Dey | https://unsplash.com/photos/uEcMjmfOJ54 |
+| give.jpg | Jelly Marketing | https://unsplash.com/photos/kqLLZnaNqxw |
+| bowl.jpg | Avni | https://unsplash.com/photos/Qmf-mOuJ7tA |
+| rice.jpg | Pixzolo Photography | https://unsplash.com/photos/Qtd5z7g4thc |
+| care.jpg | Tembinkosi Sikupela | https://unsplash.com/photos/opqGuOr1bHM |
+| together.jpg | Joshua Hoehne | https://unsplash.com/photos/0F4duBPWlCw |
+| spices.jpg | iKshana Productions | https://unsplash.com/photos/Vu7lfKQMwRo |
+| kids-meal.jpg | imdadul hussain | https://unsplash.com/photos/YiA4wqVpLQQ |
+| kids-eating.jpg | Anees Ur Rehman | https://unsplash.com/photos/j8CssVpyzAo |
+| kids-smiling.jpg | LJ | https://unsplash.com/photos/XoBWUBA3Amg |
+| kids-friends.jpg | Aman Shrivastava | https://unsplash.com/photos/w6caoaJzXIE |
+| kids-bench.jpg | Abhishek Ravi | https://unsplash.com/photos/WWaDfjWsfuM |
+| kids-together.jpg | Anil Sharma | https://unsplash.com/photos/V8dDtlNpsGE |
+| kids-group.jpg | Shashi Ghosh | https://unsplash.com/photos/kW9AoD3PodQ |
+| kids-school.jpg | Swastik Arora | https://unsplash.com/photos/nFx5TuNxz64 |

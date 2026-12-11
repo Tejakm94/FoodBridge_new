@@ -3,7 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getCurrentUser, homeFor } from "@/lib/auth";
 import { LoginForm } from "./LoginForm";
-import platter from "../../../public/images/platter.jpg";
+import handsHero from "../../../public/images/hands-hero.jpg";
 
 export default async function LoginPage() {
   const user = await getCurrentUser();
@@ -11,8 +11,8 @@ export default async function LoginPage() {
   return (
     <div className="grid min-h-[calc(100vh-4rem)] lg:grid-cols-2">
       <div className="relative isolate hidden overflow-hidden lg:block">
-        <Image src={platter} alt="A thali of rice and curries on a banana leaf" fill priority placeholder="blur" sizes="50vw" className="-z-10 object-cover" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-leaf-900/95 via-leaf-900/40 to-transparent" />
+        <Image src={handsHero} alt="An adult's hand holding a child's hand" fill priority placeholder="blur" sizes="50vw" className="-z-10 object-cover object-[70%_center]" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
         <div className="flex h-full flex-col justify-end p-12 text-white">
           <p className="h-display max-w-md text-4xl leading-tight font-semibold">
             “Annadanam mahadanam.”

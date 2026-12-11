@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import kitchen from "../../../public/images/kitchen.jpg";
-import children from "../../../public/images/children.jpg";
+import rice from "../../../public/images/rice.jpg";
+import care from "../../../public/images/care.jpg";
 import { signup } from "@/app/actions/auth";
 import { FormMessage, PendingButton, useKeepForm } from "@/components/forms";
 import { LocationPicker } from "@/components/Map";
-import { DONOR_TYPES, KARNATAKA_CITIES, RECEIVER_TYPES } from "@/lib/types";
+import { DONOR_TYPES, INDIAN_CITIES, RECEIVER_TYPES } from "@/lib/types";
 
 type R = "donor" | "receiver";
 
@@ -24,8 +24,8 @@ export function SignupForm({ initialRole }: { initialRole?: R }) {
         <div className="grid gap-4 sm:grid-cols-2">
           {(
             [
-              ["donor", "Donor", "Hotel, restaurant, convention hall, caterer or venue with surplus food.", "ring-saffron-500", kitchen],
-              ["receiver", "Receiver", "NGO, ashram, orphanage, old-age home or shelter that needs food.", "ring-leaf-500", children],
+              ["donor", "Donor", "Hotel, restaurant, convention hall, caterer or venue with surplus food.", "ring-saffron-500", rice],
+              ["receiver", "Receiver", "NGO, ashram, orphanage, old-age home or shelter that needs food.", "ring-leaf-500", care],
             ] as const
           ).map(([value, title, text, ring, img]) => (
             <button
@@ -110,10 +110,10 @@ export function SignupForm({ initialRole }: { initialRole?: R }) {
               </div>
               <div>
                 <label className="label">City *</label>
-                <select name="city" required className="input" defaultValue="">
-                  <option value="" disabled>Select…</option>
-                  {KARNATAKA_CITIES.map((c) => <option key={c}>{c}</option>)}
-                </select>
+                <input name="city" required list="fb-cities" maxLength={60} className="input" placeholder="Type your city" autoComplete="address-level2" />
+                <datalist id="fb-cities">
+                  {INDIAN_CITIES.map((c) => <option key={c} value={c} />)}
+                </datalist>
               </div>
             </div>
             <p className="text-sm text-ink/60">We capture your live location so donors and receivers can find you and FoodBridge can verify you. Please allow location when your browser asks.</p>

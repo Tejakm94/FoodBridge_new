@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
-import serving from "../../../public/images/serving.jpg";
+import together from "../../../public/images/together.jpg";
 import { requireRole } from "@/lib/auth";
 import { query, queryOne } from "@/lib/db";
 import { fmtDateTime, fmtNum } from "@/lib/format";
@@ -81,7 +81,7 @@ export default async function AdminDashboard() {
 
   return (
     <>
-    <PageHero image={serving} kicker="Private · Admin only" title="FoodBridge control room" subtitle="Every donor, every receiver, every plate." />
+    <PageHero image={together} kicker="Private · Admin only" title="FoodBridge control room" subtitle="Every donor, every receiver, every plate." />
     <div className="container-page space-y-10 py-10">
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

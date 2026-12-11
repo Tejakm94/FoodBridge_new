@@ -88,22 +88,12 @@ export const RECEIVER_TYPES = [
   "Community kitchen",
 ] as const;
 
-export const KARNATAKA_CITIES = [
-  "Bengaluru",
-  "Mysuru",
-  "Mangaluru",
-  "Hubballi",
-  "Dharwad",
-  "Belagavi",
-  "Kalaburagi",
-  "Ballari",
-  "Davanagere",
-  "Shivamogga",
-  "Tumakuru",
-  "Udupi",
-  "Vijayapura",
-  "Hassan",
-  "Other",
+/** Suggestions only: any city or town in India can be typed. */
+export const INDIAN_CITIES = [
+  "Ahmedabad", "Bengaluru", "Bhopal", "Bhubaneswar", "Chandigarh", "Chennai", "Coimbatore", "Delhi",
+  "Guwahati", "Hubballi", "Hyderabad", "Indore", "Jaipur", "Kochi", "Kolkata", "Lucknow", "Madurai",
+  "Mangaluru", "Mumbai", "Mysuru", "Nagpur", "Nashik", "Patna", "Pune", "Raipur", "Ranchi", "Surat",
+  "Thiruvananthapuram", "Vadodara", "Varanasi", "Vijayawada", "Visakhapatnam",
 ] as const;
 
 export const STATUS_LABEL: Record<DeliveryStatus, string> = {

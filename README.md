@@ -1,7 +1,7 @@
 # FoodBridge
 
 Connects food donors (hotels, restaurants, convention halls, caterers, venues) with receivers
-(NGOs, ashrams, orphanages, old-age homes, shelters) across Karnataka, and tracks every delivery.
+(NGOs, ashrams, orphanages, old-age homes, shelters) across India, and tracks every delivery.
 
 ## What's in Phase 1
 

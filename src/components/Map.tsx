@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Map as LMap, Marker } from "leaflet";
 import "leaflet/dist/leaflet.css";
 
-const KARNATAKA_CENTER: [number, number] = [12.9716, 77.5946]; // Bengaluru
+const INDIA_CENTER: [number, number] = [22.5, 79.0]; // centre of India
 const TILE_URL = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
 const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 
@@ -33,7 +33,7 @@ export function PinMap({ pins, route = false, height = 320 }: { pins: Pin[]; rou
     let cancelled = false;
     loadLeaflet().then((L) => {
       if (cancelled || !el.current) return;
-      map = L.map(el.current, { scrollWheelZoom: false }).setView(KARNATAKA_CENTER, 7);
+      map = L.map(el.current, { scrollWheelZoom: false }).setView(INDIA_CENTER, 5);
       L.tileLayer(TILE_URL, { attribution: ATTRIBUTION, maxZoom: 19 }).addTo(map);
       const points = pins.map((p) => [p.lat, p.lng] as [number, number]);
       pins.forEach((p) =>
@@ -100,7 +100,7 @@ export function LocationPicker({
     let cancelled = false;
     loadLeaflet().then((L) => {
       if (cancelled || !el.current) return;
-      const map = L.map(el.current).setView(initial ? [initial.lat, initial.lng] : KARNATAKA_CENTER, initial ? 14 : 11);
+      const map = L.map(el.current).setView(initial ? [initial.lat, initial.lng] : INDIA_CENTER, initial ? 14 : 5);
       L.tileLayer(TILE_URL, { attribution: ATTRIBUTION, maxZoom: 19 }).addTo(map);
       const place = (lat: number, lng: number, src: LocationSource) => {
         if (!markerRef.current) {

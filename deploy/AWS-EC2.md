@@ -34,7 +34,7 @@ The manual steps below do the same thing by hand.
 
 ## 1. Launch the server (AWS Console → EC2 → Launch instance)
 
-- **Region:** Asia Pacific (Mumbai) `ap-south-1`, closest to Karnataka.
+- **Region:** Asia Pacific (Mumbai) `ap-south-1` (or Hyderabad `ap-south-2`), closest to users in India.
 - **AMI:** Ubuntu Server 24.04 LTS.
 - **Instance type:** `t4g.small` (2 vCPU, 2 GB, ARM, low cost) or `t3.small` (x86). 1 GB machines are too small to build the app.
 - **Key pair:** create one and download the `.pem` file.
