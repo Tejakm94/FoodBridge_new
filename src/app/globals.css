@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fffaf1;
+  --ink: #1d2a22;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-leaf-50: #eef8f1;
+  --color-leaf-100: #d5eedd;
+  --color-leaf-200: #a9dcbb;
+  --color-leaf-500: #2f9b5f;
+  --color-leaf-600: #237d4b;
+  --color-leaf-300: #7cc79a;
+  --color-leaf-700: #1b623b;
+  --color-leaf-800: #154d2f;
+  --color-leaf-900: #0f3a23;
+  --color-saffron-50: #fff6e6;
+  --color-saffron-100: #ffe8bf;
+  --color-saffron-400: #f7a928;
+  --color-saffron-500: #ee8f0b;
+  --color-saffron-200: #ffd88a;
+  --color-saffron-600: #cc7206;
+  --color-saffron-700: #a35905;
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fraunces);
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .card { @apply rounded-2xl border border-black/5 bg-white shadow-sm; }
+  .btn, .btn-primary, .btn-accent, .btn-ghost, .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold transition
+      disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer;
+  }
+  .btn-primary { @apply bg-leaf-600 text-white hover:bg-leaf-700; }
+  .btn-accent { @apply bg-saffron-500 text-white hover:bg-saffron-600; }
+  .btn-ghost { @apply border border-black/10 bg-white text-ink hover:bg-black/5; }
+  .btn-danger { @apply border border-red-200 bg-white text-red-700 hover:bg-red-50; }
+  .label { @apply mb-1 block text-sm font-medium text-ink/80; }
+  .input {
+    @apply w-full rounded-xl border border-black/10 bg-white px-3.5 py-2.5 text-sm outline-none transition
+      focus:border-leaf-500 focus:ring-4 focus:ring-leaf-100;
+  }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .h-display { @apply font-display tracking-tight; }
+}
+
+/* Leaflet pins */
+.fb-pin {
+  width: 18px; height: 18px; border-radius: 9999px; border: 3px solid white;
+  box-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+.leaflet-container { font-family: inherit; z-index: 0; }
+
+/* Compact header buttons on phones */
+@media (max-width: 640px) {
+  header nav .btn-ghost,
+  header nav .btn-accent,
+  header nav .btn-primary {
+    padding: 0.45rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

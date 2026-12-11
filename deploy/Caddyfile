@@ -1,0 +1,6 @@
+# Caddy gets and renews a free HTTPS certificate for $DOMAIN automatically.
+# HTTPS is required: browsers only share live location with secure sites.
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy app:3000
+}
