@@ -9,7 +9,26 @@ One EC2 server runs three containers:
 | `caddy` | `caddy:2-alpine` | Public entry point on ports 80/443. Gets and renews a free HTTPS certificate |
 
 HTTPS is required, not optional: phones only share **live location** with secure (https) sites.
-So you need a domain name, for example `foodbridge.in` or `app.yourdomain.com`.
+Without a domain, the site uses a free `sslip.io` address made from the server's IP
+(for example `13-233-10-5.sslip.io`), and HTTPS still works.
+
+---
+
+## Quick route: one command from your Mac
+
+1. Do step 1 below (launch the server, open ports 22/80/443, attach an Elastic IP).
+2. Your settings are already in `.env.ec2`: random secrets, admin email and admin password.
+   `DOMAIN` is filled in from the IP automatically.
+3. Run this from the `Claude_Foodbridge` folder:
+
+```bash
+./deploy/deploy-ec2.sh <ELASTIC_IP> ~/Downloads/foodbridge.pem
+```
+
+It installs Docker, adds swap, copies the code and settings, starts the app with HTTPS, and schedules
+daily backups. Run the same command again to release a new version; the database is kept.
+
+The manual steps below do the same thing by hand.
 
 ---
 
@@ -27,9 +46,10 @@ So you need a domain name, for example `foodbridge.in` or `app.yourdomain.com`.
 
 Then go to **EC2 → Elastic IPs → Allocate** and associate the address with the instance, so the IP never changes.
 
-## 2. Point your domain at it
+## 2. Point your domain at it (skip if using sslip.io)
 
 At your domain registrar (or Route 53), add an **A record**: `foodbridge.yourdomain.com → <Elastic IP>`.
+Then set `DOMAIN=foodbridge.yourdomain.com` in `.env.ec2` and run the deploy command again.
 
 ## 3. Install Docker on the server
 
