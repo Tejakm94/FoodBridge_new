@@ -28,6 +28,20 @@ Without a domain, the site uses a free `sslip.io` address made from the server's
 It installs Docker, adds swap, copies the code and settings, starts the app with HTTPS, and schedules
 daily backups. Run the same command again to release a new version; the database is kept.
 
+## Quick route 2: you cloned the repo on the server with git
+
+The `.env` in git is for testing on a Mac (`DOMAIN=localhost`, ports 8080/8443, demo data). Don't run
+the server on it. In the cloned folder on the server, run:
+
+```bash
+./deploy/server-setup.sh
+```
+
+It writes a server `.env` (sslip.io address from the server's IP, ports 80/443, new secrets, no demo
+data), keeps the old one as `.env.mac-backup`, and builds and starts everything. To also wipe the
+database for a clean start (deletes all accounts and data): `./deploy/server-setup.sh --fresh`.
+To update later: `git pull && sudo docker compose up -d --build`.
+
 The manual steps below do the same thing by hand.
 
 ---
